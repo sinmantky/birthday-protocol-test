@@ -795,9 +795,11 @@
       document.getElementById("rankScore").textContent = "TOTAL SCORE: " + s + " PT";
     }
 
-    function toggleBGM() {
-      initAudio();
-      var btn = document.getElementById("bgmBtn");
+function toggleBGM() {
+
+initAudio();
+
+var btn = document.getElementById("bgmBtn");
       if (isBgmPlaying) {
         clearInterval(bgmTimer);
         bgmTimer = null;
